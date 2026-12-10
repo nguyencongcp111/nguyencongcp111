@@ -11,7 +11,7 @@
 
 ## `01` / ABOUT ME
 
-Hi, I'm Cong, an IT student at **[Your University]** with a focus on backend development.
+Hi, I'm Cong, an IT student at **Hanoi University of Resource and Environment** with a focus on backend development.
 
 I learn best by building: designing APIs, modeling data, and figuring out what happens when one service in a system fails. I still have a lot to learn, and I'm looking for a **[Fresher / Intern] Backend Developer** role where I can grow with an experienced team.
 
