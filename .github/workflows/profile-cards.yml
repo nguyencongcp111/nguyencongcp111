@@ -20,15 +20,15 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&bg_color=0A1628&title_color=60A5FA&icon_color=22D3EE&text_color=CBD5E1&border_color=1E3A6E
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
       - name: Top languages card
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&bg_color=0A1628&title_color=60A5FA&text_color=CBD5E1&border_color=1E3A6E
+          options: username=${{ github.repository_owner }}&layout=compact&hide=makefile,html&bg_color=0A1628&title_color=60A5FA&text_color=CBD5E1&border_color=1E3A6E
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
       - name: Commit cards
         run: |
