@@ -16,10 +16,10 @@ Hi, I'm Cong, an IT student at **[Your University]** with a focus on backend dev
 I learn best by building: designing APIs, modeling data, and figuring out what happens when one service in a system fails. I still have a lot to learn, and I'm looking for a **[Fresher / Intern] Backend Developer** role where I can grow with an experienced team.
 
 ```yaml
-education : "[Major] @ [University], [start year] - [graduation year]"
+education : "IT @ HUNRE, 2023 - 2027"
 focus     : "Java & Spring Boot backend"
-learning  : "[What you are studying right now]"
-goal      : "[Your short-term career goal]"
+learning  : "Full-stacking"
+goal      : "Having a real job"
 ```
 
 <br />
@@ -91,8 +91,8 @@ goal      : "[Your short-term career goal]"
 
 <p align="center">
   <a href="https://github.com/nguyencongcp111"><img src="https://img.shields.io/badge/GitHub-0A1A3A?style=for-the-badge&logo=github&logoColor=22D3EE" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-0E7490?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/st4rryn1ght1710"><img src="https://img.shields.io/badge/LinkedIn-1D4ED8?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="nguyencongcp123@gmail.com"><img src="https://img.shields.io/badge/Email-0E7490?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center"><sub><code>$ echo "Thanks for stopping by."</code></sub></p>
